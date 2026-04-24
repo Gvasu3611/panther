@@ -2058,7 +2058,7 @@ export default function App() {
   const [isLoading, setIsLoading] = useState(true);
   const [isGlobalRefreshing, setIsGlobalRefreshing] = useState(false);
   const [currentPage, setCurrentPage] = useState("dashboard");
-  const [isDemoMode, setIsDemoMode] = useState(true); // Default to true for reviewer
+  const [isDemoMode, setIsDemoMode] = useState(false); // Changed to false to show sign-in page
   const [isFaucetLoading, setIsFaucetLoading] = useState(false);
   const [biometricEnabled, setBiometricEnabled] = useState(true);
   const [isSimulationEnabled, setIsSimulationEnabled] = useState(true);
